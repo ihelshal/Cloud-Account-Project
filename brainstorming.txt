@@ -1,0 +1,38 @@
+# In[]: Accounts
+
+Design class CloudAccount
+Att:    
+    - ID / owner (DONE)
+    - resources (DONE)
+
+Actions:
+    - assign owner/ID (DONE)
+    - add resources (DONE)
+    - remove resources
+    - update config resources
+    - montly cost
+    - list resourse / utilization
+    - save
+
+# In[]: VM / Storage
+
+# another 2 classes VM and Storage
+# monthly_cost -> VM
+# monthly_cost -> Storage
+
+
+# In[]: 
+
+# obj = CloudResources("001A", "VM")
+# obj = VirtualMachine("001A", "VM", 4, 1000, -1)
+# print(obj.monthly_cost())
+
+StorageBucket.current_resourse_list()
+obj = StorageBucket(
+    rid="001A", 
+    name="Storage",
+    storage_type="s3",
+    gb= 8000,
+    region='us-east'
+)
+print(obj.monthly_cost())
